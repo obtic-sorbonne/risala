@@ -2,6 +2,8 @@
 
 **Risala** (رسالة, Arabic for *letter*) brings together the tools developed to transcribe and explore a corpus of handwritten letters, mostly in Algerian dialectal Arabic, exchanged between Algerian detainees of the Larzac internment camp and their relatives, and intercepted by the French administration in August and September 1961.
 
+👉 **Live demo:** https://obtic-sorbonne.github.io/risala/
+
 This repository accompanies the paper:
 
 > Alrahabi, M., Benabdallah, R. & Debbech, O. (2026). *From Manuscripts to Data: A Multi-LLM Approach to Transcribing and Exploring Confiscated Letters from Larzac (1961)*. Submitted to DH2027.
