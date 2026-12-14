@@ -131,5 +131,4 @@ python scripts/excel_to_json.py             # reads lettres.xlsx, writes lettres
 The scanned letters, their transcriptions and the annotated spreadsheet are not included, for reasons of archival regulation and personal data protection. Researchers interested in the corpus may contact the authors.
 
 ## License
-
-Code released under the [MIT License](LICENSE).
+MIT © 2026 Motasem Alrahabi
